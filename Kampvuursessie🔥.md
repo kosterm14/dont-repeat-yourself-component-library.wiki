@@ -143,6 +143,16 @@ Goede communicatie en resultaten redelijk af.
 
 **Marwa:** Goed dat je veel aan progressive enhancement. Goed dat je veel ideeën had en met de kennisclips aan het knutselen bent!
 
+### Tips - wat kan beter?
+
+**Nazneen:** Begin met mobile first.
+
+**Marco:** Meer je mening laten weten over alles.
+
+**Tobias:** Iets meer aangeven wat je aan het doen was.
+
+**Marwa:** Meer laten weten wat je doet. 
+
 <br></br>
 
 ***
