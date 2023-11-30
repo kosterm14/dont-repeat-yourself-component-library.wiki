@@ -1,4 +1,16 @@
-## Standup
+## Begin standup
+
+`13-11-2023`
+
+Op deze eerste dag van sprint 16 hebben we samen met het team gezeten en besproken wat er allemaal moest gebeuren. We zijn er achter gekomen dat we na de laatste oplevering met Charley nog wat zaken niet zeker wisten. We hebben samen vragen opgesteld (zie analyseren). We hebben Charley een bericht gestuurd in teams om een afspraak te maken. We hebben de afspraak staan op dindsdag 21 november.
+
+## Midden standup
+
+`21-11-2023`
+
+Vandaag hebben we een meeting met Charley gehad. Hierin hebben we onze ideeën besproken en Charley's feedback genoteerd. (zie analyseren). Na deze afspraak zijn we met het team gaan zitten om alle taken te noteren en per persoon te verdelen. Iedereen ging verder met zijn/haar eigen pagina en sommigen hebben er een nieuwe pagina bij. 
+
+## Eind standup
 
 `29-11-2023`
 
