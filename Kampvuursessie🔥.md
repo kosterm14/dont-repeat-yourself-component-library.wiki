@@ -106,7 +106,17 @@
 
 ### Tops - complimenten🫂!
 
-**Danique:**
+**Danique:** 
+
+**Nazneen:**
+
+**Tobias:** 
+
+**Marwa:** 
+
+### Tips - wat kan er beter?
+
+**Danique:** Laat op tijd weten als je ergens mee vast loopt.
 
 **Nazneen:**
 
