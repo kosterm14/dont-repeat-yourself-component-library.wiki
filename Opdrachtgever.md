@@ -2,6 +2,8 @@
 
 `30-11-2023`
 
+Vandaag hebben we de opdrachtgever gesproken. Hierin hebben we feedback gekregen op ons werk. Dit is de feedback:
+
 **Font-size:**
 * 20px
 
