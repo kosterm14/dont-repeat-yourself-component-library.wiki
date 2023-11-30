@@ -24,6 +24,16 @@
 
 **Marwa:** 
 
+### Tips - wat kan er beter?
+
+**Danique:** Laat op tijd weten als je ergens mee vast loopt.
+
+**Nazneen:**
+
+**Tobias:** 
+
+**Marwa:** 
+
 <br></br>
 
 ***
@@ -53,6 +63,16 @@
 **Tobias:** 
 
 **Nazneen:** 
+
+### Tips - wat kan er beter?
+
+**Danique:** Laat op tijd weten als je ergens mee vast loopt.
+
+**Nazneen:**
+
+**Tobias:** 
+
+**Marwa:** 
 
 <br></br>
 
@@ -84,7 +104,17 @@
 
 **Marwa:** 
 
-<br></br>
+### Tips - wat kan er beter?
+
+**Danique:** Laat op tijd weten als je ergens mee vast loopt.
+
+**Nazneen:**
+
+**Tobias:** 
+
+**Marwa:** 
+
+<br><br>
 
 ***
 
