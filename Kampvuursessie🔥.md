@@ -173,7 +173,7 @@ Een hoop input qua ideeën etc, erg creatief bezig.
 ##  Marco samenvatting (Kampvuursessie 🔥) 
 
 ### Hoe ging de samenwerking? Wat ging goed?
-
+Ik vond de samenwerking goed gaan, we deden regelmatig stand-ups om onze voortgang te bespreken. Iedereen was aanwezig en nam goed hun taken op ze.
 
 ### Volgende keer beter als team, Wat ging er minder goed?
 
@@ -182,31 +182,35 @@ Een hoop input qua ideeën etc, erg creatief bezig.
 ### Doelen behaald die in het team canvas staan?
 
 **Persoonlijke doel:** 
+> Een product leveren dat voldoet aan de wensen van de opdrachtgever. Een hoog genoeg niveau bereiken van Hygraph waarmee ik mijn team kan helpen. Ook wil ik meer nadruk leggen op responsive werken.
+
+Ik heb mijn doel behaald door een product te leveren waarvan de opdrachtgever blij werd. Ook heb ik mijn pagina responsive gemaakt voor mobiel, tablet en desktop formaat.
 
 **Teamdoel:** 
+> De opdrachtgever blij maken en een verbeterde samenwerking ten opzichte van vorige sprint.
 
+Naast dat we een product geleverd hebben dat voldeed aan de wensen van de opdrachtgever hebben we onze samenwerking verbeterd door het onder anderen consistenter stand-ups te houden dan vorige sprint. Ook de aanwezigheid was beter. Iedereen was bijna elke dag aanwezig. Vorige sprint waren daar wat problemen mee.
 
 ### Tops - complimenten🫂!
 
 **Danique:** 
 
-**Nazneen:**
+**Nazneen:** Je geeft altijd erg duidelijke updates over je voortgang op whatsapp. Dit is er
 
-**Tobias:** 
+**Tobias:** Je bent altijd aanwezig, dat is belangrijk en fijn om zo'n betrouwbaar. Je blijft achter als anderen hulp nodig hebben terwijl je eigenlijk al weg kon gaan.
 
 **Marwa:** 
 
 ### Tips - wat kan er beter?
 
-**Danique:** Laat op tijd weten als je ergens mee vast loopt.
+**Danique:** Neem wat moeilijkere taken op je. Ik heb het gevoel dat je in je comfortzone blijft wat betreft de moeilijkheid van de taken die je op je neemt. Ik denk dat je meer kan.
 
 **Nazneen:**
 
-**Tobias:** 
+**Tobias:** Naar mijn mening had je meer features toe kunnen voegen aan je pagina. Je hebt meer in je dan je laat zien.
 
 **Marwa:** 
 
 <br></br>
 
 ***
-
