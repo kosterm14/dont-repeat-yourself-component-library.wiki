@@ -20,11 +20,11 @@ Ons team doel was een goede website opleveren voor Charley en haar blij maken. E
 
 ### Tops - complimenten🫂!
 
-**Danique:**
+**Danique:** Heel fijn dat je altijd klaar staat voor ons en dat je altijd reageert op de berichten , heel goed met het notuleren van feedback en andere zaken. 
 
-**Marco:**
+**Marco:** Heel fijn dat je ons altijd helpt met het oplossen van errors en andere code vragen. Fijn dat je ook altijd reageert op de app. 
 
-**Tobias:** 
+**Tobias:** Fijn dat je er altijd bent, goed gedaan met het verwerken van de feedback en het helpen met de Component Library.  
 
 **Marwa:** 
 
