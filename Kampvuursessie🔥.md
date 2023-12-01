@@ -2,17 +2,21 @@
 
 ### Hoe ging de samenwerking? Wat ging goed?
 
+De samenwerking ging goed, deze keer was ik aanwezig, dus kon ik fijn samenwerken en communiceren met mijn team. We hebben een voldoende website opgeleverd bij de opdrachtgever. 
 
 ### Volgende keer beter als team, Wat ging er minder goed?
 
-
+Het goed inplannen van taken, stand-ups en het merchen van de pagina's, kan de volgende keer beter. Het was deze keer heel rommelig.  
 
 ### Doelen behaald die in het team canvas staan?
 
 **Persoonlijke doel:** 
 
+Mijn persoonlijke doel was het opleveren van een goede pagina en werken met hygrapgh. Het opleveren van een pagina is gelukt! Het werken met Hygrapgh is niet gelukt, dit ga ik oppakken in de volgende sprint. 
+
 **Teamdoel:** 
 
+Ons team doel was een goede website opleveren voor Charley en haar blij maken. En een fijne samenwerking. We hebben alle twee de doelen behaald.  
 
 ### Tops - complimenten🫂!
 
