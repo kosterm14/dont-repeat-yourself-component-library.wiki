@@ -13,3 +13,4 @@ Justus heeft hier feedback op gegeven. De punten waar we nu nog aan moeten werke
 * Projectboard weer normaal inrichten.
 * In de projectboard geen grote taken als componenten noteren, maar kleine deeltjes van componenten.
 * Elkaar meer laten weten wat je doet in de component.
+* Projectplan en standups inrichten zoals Amir, Tristan en Demi.
