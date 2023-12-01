@@ -33,9 +33,9 @@ Ons team doel was een goede website opleveren voor Charley en haar blij maken. E
 
 **Danique:** Laat op tijd weten als je ergens mee vast loopt.
 
-**Marco:**
+**Marco:** Laat je meer van je  horen tijdens de stand-ups en andere momenten. Meer je meningen delen. 
 
-**Tobias:** 
+**Tobias:** Meer je meningen delen en meer laten horen tijdens stand-ups.  
 
 **Marwa:** 
 
