@@ -33,7 +33,7 @@ Ons team doel was een goede website opleveren voor Charley en haar blij maken. E
 
 **Danique:** Laat op tijd weten als je ergens mee vast loopt.
 
-**Nazneen:**
+**Marco:**
 
 **Tobias:** 
 
