@@ -26,7 +26,8 @@ Ons team doel was een goede website opleveren voor Charley en haar blij maken. E
 
 **Tobias:** Fijn dat je er altijd bent, goed gedaan met het verwerken van de feedback en het helpen met de Component Library.  
 
-**Marwa:** 
+**Marwa:** Heel goed gedaan met het maken van de kennisclips pagina, heel fijn dat je altijd met ideeën komt. 
+
 
 ### Tips - wat kan er beter?
 
