@@ -127,36 +127,42 @@ Ons team doel was een goede website opleveren voor Charley en haar blij maken. E
 ##  Tobias samenvatting (Kampvuursessie 🔥) 
 
 ### Hoe ging de samenwerking? Wat ging goed?
-
+Ik vond de communicatie erg goed deze sprint, we hebben elkaar meer op de hoogte gehouden qua waar we waren en hoe het ging. Dit was grotendeels te danken door de hoeveelheid standups.
 
 ### Volgende keer beter als team, Wat ging er minder goed?
-
+Ik denk dat het beter zou zijn wat we voor wanneer inplannen, dus dat deel A halvewege af is en deel B de week erna.
 
 
 ### Doelen behaald die in het team canvas staan?
+Ja
 
 **Persoonlijke doel:** 
 
-**Teamdoel:** 
 
+**Teamdoel:** 
+Ja hebben we behaald, commutatie en samenwerking vond ik een stuk beter gaan en de opdrachtgever was tevreden.
 
 ### Tops - complimenten🫂!
 
 **Danique:**
+Je hebt hard gewerkt deze sprint, motiverend om te zien.
 
 **Marco:**
+Erg behulpzaam, overal brandjes aan het blussen.
 
 **Nazneen:** 
+Communicatief erg helder en vooral enthousiast, fijn om naar te luisteren.
 
 **Marwa:** 
+Een hoop input qua ideeën etc, erg creatief bezig.
 
 ### Tips - wat kan er beter?
 
-**Danique:** Laat op tijd weten als je ergens mee vast loopt.
+**Danique:** 
 
 **Nazneen:**
 
-**Tobias:** 
+**Marco**
 
 **Marwa:** 
 
