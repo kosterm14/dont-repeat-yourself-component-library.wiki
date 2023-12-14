@@ -84,46 +84,6 @@ Ons team doel was een goede website opleveren voor Charley en haar blij maken. E
 
 ***
 
-##  Marwa samenvatting (Kampvuursessie 🔥) 
-
-### Hoe ging de samenwerking? Wat ging goed?
-
-
-### Volgende keer beter als team, Wat ging er minder goed?
-
-
-
-### Doelen behaald die in het team canvas staan?
-
-**Persoonlijke doel:** 
-
-**Teamdoel:** 
-
-
-### Tops - complimenten🫂!
-
-**Danique:**
-
-**Marco:**
-
-**Tobias:** 
-
-**Nazneen:** 
-
-### Tips - wat kan er beter?
-
-**Danique:** Laat op tijd weten als je ergens mee vast loopt.
-
-**Nazneen:**
-
-**Tobias:** 
-
-**Marwa:** 
-
-<br></br>
-
-***
-
 ##  Tobias samenvatting (Kampvuursessie 🔥) 
 
 ### Hoe ging de samenwerking? Wat ging goed?
@@ -208,6 +168,46 @@ Naast dat we een product geleverd hebben dat voldeed aan de wensen van de opdrac
 **Nazneen:**
 
 **Tobias:** Naar mijn mening had je meer features toe kunnen voegen aan je pagina. Je hebt meer in je dan je laat zien.
+
+**Marwa:** 
+
+<br></br>
+
+***
+
+##  Marwa samenvatting (Kampvuursessie 🔥) 
+
+### Hoe ging de samenwerking? Wat ging goed?
+
+
+### Volgende keer beter als team, Wat ging er minder goed?
+
+
+
+### Doelen behaald die in het team canvas staan?
+
+**Persoonlijke doel:** 
+
+**Teamdoel:** 
+
+
+### Tops - complimenten🫂!
+
+**Danique:**
+
+**Marco:**
+
+**Tobias:** 
+
+**Nazneen:** 
+
+### Tips - wat kan er beter?
+
+**Danique:** Laat op tijd weten als je ergens mee vast loopt.
+
+**Nazneen:**
+
+**Tobias:** 
 
 **Marwa:** 
 
