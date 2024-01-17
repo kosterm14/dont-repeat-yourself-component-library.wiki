@@ -179,12 +179,14 @@ Naast dat we een product geleverd hebben dat voldeed aan de wensen van de opdrac
 
 ### Hoe ging de samenwerking? Wat ging goed?
 
+Iedereen had hun taak af en nam daarvoor verantwoording
 
 ### Volgende keer beter als team, Wat ging er minder goed?
 
-
+Het communiceren van wat we aan het doen zijn tijdens de standups kan beter, dus bijvoorbeeld elkaar laten zien en feedback krijgen (issue)
 
 ### Doelen behaald die in het team canvas staan?
+Ja
 
 **Persoonlijke doel:** Opdracht geheel aan Charley leveren
 
