@@ -186,30 +186,30 @@ Naast dat we een product geleverd hebben dat voldeed aan de wensen van de opdrac
 
 ### Doelen behaald die in het team canvas staan?
 
-**Persoonlijke doel:** 
+**Persoonlijke doel:** Opdracht geheel aan Charley leveren
 
-**Teamdoel:** 
+**Teamdoel:** Om goed te communiceren
 
 
 ### Tops - complimenten🫂!
 
-**Danique:**
+**Danique:** Soort van teamleader,goede communicatie
 
-**Marco:**
+**Marco:** Je kan goed coderen en je helpt ons altijd hiermee.
 
-**Tobias:** 
+**Tobias:** Je communiceert wel goed als je bv niet gaat komen en je bent altijd aanwezig
 
-**Nazneen:** 
+**Nazneen:** Projectboard heel goed ingericht.
 
 ### Tips - wat kan er beter?
 
 **Danique:** Laat op tijd weten als je ergens mee vast loopt.
 
-**Nazneen:**
+**Nazneen:** Minder stressen
 
-**Tobias:** 
+**Tobias:** Meer coderen
 
-**Marwa:** 
+**Marco:** Op tijd beginnen met je opdrachten
 
 <br></br>
 
